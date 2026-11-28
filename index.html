@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JETOUR — Chegaralarni unuting</title>
+<meta name="description" content="JETOUR avtomobillari: T1, T2, X50, X70+, DASHING.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><span>JETOUR</span><i></i></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo"><img src="images/logo.png" alt="JETOUR logotipi" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'JETOUR'}))"></a>
+  <nav id="menu" aria-label="Asosiy menyu">
+    <a href="#home">Bosh sahifa</a><a href="#models">Modellar</a><a href="#cars">Avtomobillar</a><a href="#about">Biz haqimizda</a><a href="#contact">Aloqa</a>
+    <div class="auth-m"><button class="btn ghost" data-auth="login">Kirish</button><button class="btn gold" data-auth="register">Ro‘yxatdan o‘tish</button></div>
+  </nav>
+  <div class="auth"><button class="btn ghost" data-auth="login">Kirish</button><button class="btn gold" data-auth="register">Ro‘yxatdan o‘tish</button></div>
+  <button class="burger" id="burger" aria-label="Menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-in reveal">
+    <p class="eyebrow">JETOUR UZBEKISTAN</p>
+    <h1>CHEGARALARNI UNUTING</h1>
+    <p class="lead">Har bir sayohat yangi imkoniyat.</p>
+    <div class="row"><a href="#cars" class="btn gold">Modellarni ko‘rish</a><a href="#about" class="btn ghost">Batafsil ma'lumot</a></div>
+  </div>
+</section>
+
+<section class="sec" id="models">
+  <h2 class="reveal">Modellar</h2>
+  <div class="chips reveal" id="chips"></div>
+</section>
+
+<section class="sec dark" id="cars">
+  <h2 class="reveal">Avtomobillar katalogi</h2>
+  <div class="filters glass reveal">
+    <input type="search" id="q" placeholder="Model nomi bo‘yicha qidiruv" aria-label="Qidiruv">
+    <select id="fModel" aria-label="Model"><option value="">Barcha modellar</option></select>
+    <select id="fYear" aria-label="Yil"><option value="">Barcha yillar</option></select>
+    <select id="fStatus" aria-label="Holat"><option value="">Barcha holatlar</option></select>
+    <select id="fSort" aria-label="Saralash"><option value="">Saralash</option><option value="asc">Narx: arzondan</option><option value="desc">Narx: qimmatdan</option></select>
+    <button class="btn ghost" id="clear">Tozalash</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Narx, yil va texnik ma'lumotlar rasmiy dilerlar bilan tasdiqlanmaguncha ko‘rsatilmaydi. Manba: jetour.com.uz, jetour-motor.uz, jetourglobal.com.</p>
+</section>
+
+<section class="sec" id="about">
+  <h2 class="reveal">Biz haqimizda</h2>
+  <p class="wide reveal">JETOUR — sayohat va sarguzasht ruhidagi avtomobillar brendi. Bu sahifa brend taqdimoti uchun yaratilgan demo-sayt bo‘lib, rasmiy ma'lumotlar dilerlardan olinadi.</p>
+  <h2 class="reveal">Nima uchun JETOUR?</h2>
+  <div class="feat">
+    <article class="glass reveal"><h3>Zamonaviy dizayn</h3><p>Ifodali va zamonaviy tashqi ko‘rinish.</p></article>
+    <article class="glass reveal"><h3>Sayohatga mos</h3><p>Oila va uzoq yo‘llar uchun mo‘ljallangan modellar.</p></article>
+    <article class="glass reveal"><h3>Diler tarmog‘i</h3><p>Rasmiy dilerlar orqali xizmat va maslahat.</p></article>
+    <article class="glass reveal"><h3>Test-drayv</h3><p>Avtomobilni sotib olishdan oldin sinab ko‘ring.</p></article>
+  </div>
+</section>
+
+<section class="sec dark" id="testdrive">
+  <h2 class="reveal">Test-drayvga yozilish</h2>
+  <form id="tdForm" class="glass form reveal" novalidate>
+    <label>Ism<input name="name" required></label>
+    <label>Telefon<input name="phone" type="tel" placeholder="+998 90 123 45 67" required></label>
+    <label>Model<select name="model" id="tdModel" required><option value="">Tanlang</option></select></label>
+    <label>Sana<input name="date" type="date" required></label>
+    <button class="btn gold" type="submit">Yozilish</button>
+    <p class="msg" id="tdMsg" role="status"></p>
+  </form>
+</section>
+
+<section class="sec">
+  <h2 class="reveal">Mijozlar fikrlari</h2>
+  <div class="feat">
+    <blockquote class="glass reveal">“Namuna matn: bu yerga haqiqiy mijoz fikri qo‘yiladi.” <cite>— Mijoz 1 (namuna)</cite></blockquote>
+    <blockquote class="glass reveal">“Namuna matn: bu yerga haqiqiy mijoz fikri qo‘yiladi.” <cite>— Mijoz 2 (namuna)</cite></blockquote>
+    <blockquote class="glass reveal">“Namuna matn: bu yerga haqiqiy mijoz fikri qo‘yiladi.” <cite>— Mijoz 3 (namuna)</cite></blockquote>
+  </div>
+</section>
+
+<section class="sec dark" id="contact">
+  <h2 class="reveal">Aloqa</h2>
+  <p class="wide reveal">JETOUR Toshkent (Vector Auto Holding rasmiy dileri, jetour.com.uz ma'lumoti): Toshkent City, Furqat ko‘chasi 18 · <a href="tel:+998781205544">+998 78 120 55 44</a> · <a href="mailto:info@jetour.com.uz">info@jetour.com.uz</a></p>
+  <div class="row reveal"><a class="btn ghost" href="https://jetour.com.uz/" target="_blank" rel="noopener">jetour.com.uz</a><a class="btn ghost" href="https://jetour-motor.uz/" target="_blank" rel="noopener">jetour-motor.uz</a><a class="btn ghost" href="https://www.jetourglobal.com/" target="_blank" rel="noopener">jetourglobal.com</a></div>
+</section>
+</main>
+
+<footer><b>JETOUR</b><span>© 2026 Demo loyiha. Rasmiy sayt emas.</span></footer>
+<button id="top" aria-label="Yuqoriga">↑</button>
+
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-label="Kirish yoki ro‘yxatdan o‘tish">
+  <div class="box glass">
+    <button class="x" data-close aria-label="Yopish">×</button>
+    <div class="tabs"><button data-tab="login">Kirish</button><button data-tab="register">Ro‘yxatdan o‘tish</button></div>
+    <form id="loginForm" class="form" novalidate>
+      <label>Email<input name="email" type="email" autocomplete="email"><small></small></label>
+      <label>Parol<span class="pw"><input name="password" type="password" autocomplete="current-password"><button type="button" class="eye">Ko‘rsat</button></span><small></small></label>
+      <button class="btn gold" type="submit">Kirish</button><p class="msg"></p>
+    </form>
+    <form id="regForm" class="form" novalidate>
+      <label>Ism va familiya<input name="name" autocomplete="name"><small></small></label>
+      <label>Telefon<input name="phone" type="tel" placeholder="+998901234567"><small></small></label>
+      <label>Email<input name="email" type="email"><small></small></label>
+      <label>Parol<span class="pw"><input name="password" type="password" autocomplete="new-password"><button type="button" class="eye">Ko‘rsat</button></span><small></small></label>
+      <label>Parolni tasdiqlang<span class="pw"><input name="confirm" type="password" autocomplete="new-password"><button type="button" class="eye">Ko‘rsat</button></span><small></small></label>
+      <button class="btn gold" type="submit">Ro‘yxatdan o‘tish</button><p class="msg"></p>
+    </form>
+    <p class="note">Bu faqat frontend demo: ma'lumotlar brauzerda (localStorage) saqlanadi va parol shifrlanmaydi. Haqiqiy tizim uchun backend (server, xavfsiz parol hash, HTTPS, sessiya/JWT) kerak.</p>
+  </div>
+</div>
+
+<div class="modal" id="carModal" role="dialog" aria-modal="true" aria-label="Avtomobil haqida">
+  <div class="box glass wide-box"><button class="x" data-close aria-label="Yopish">×</button><div id="carBody"></div></div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
